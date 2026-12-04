@@ -1,0 +1,23 @@
+fichier,colonne,description,unite,source_id
+regions.csv,code,Code Insee de la région,,—
+regions.csv,region,Nom de la région,,—
+regions.csv,offres,Offres d’emploi du métier M1841,offres,france_travail_offres
+regions.csv,offres_evolution,Évolution des offres sur un an,%,france_travail_offres
+regions.csv,demandeurs,Demandeurs d’emploi du métier M1841,personnes,france_travail_offres
+regions.csv,demandeurs_evolution,Évolution des demandeurs sur un an,%,france_travail_offres
+regions.csv,tension,Offres pour un demandeur (offres ÷ demandeurs),ratio,france_travail_offres
+regions.csv,salaire_moins_35,Salaire médian des moins de 35 ans,€ brut / mois,insee_salaires
+regions.csv,salaire_35_plus,Salaire médian des 35 ans et plus,€ brut / mois,insee_salaires
+regions.csv,salaire_median,Salaire médian tous âges,€ brut / mois,insee_salaires
+regions.csv,loyer_m2,Loyer d’annonce médian,€ / m²,carte_loyers
+france.csv,(toutes),"Mêmes colonnes que regions.csv, pour la France entière",,—
+experience.csv,niveau,Expérience demandée ou détenue,,france_travail_profils
+experience.csv,offres,Offres qui demandent ce niveau,offres,france_travail_profils
+experience.csv,demandeurs,Demandeurs ayant ce niveau,personnes,france_travail_profils
+metiers.csv,metier,Nom du métier,,—
+metiers.csv,p25,25 % des postes paient moins,k€ brut / an,source_id
+metiers.csv,mediane,Salaire médian,k€ brut / an,source_id
+metiers.csv,p75,25 % des postes paient plus,k€ brut / an,source_id
+metiers.csv,fourchette,"source si P25 et P75 sont publiés, estimation si calculés à ±15 % de la médiane",,—
+contexte.csv,valeur,Chiffre de contexte national,voir unite,source_id
+contexte.csv,statut,"source si publié tel quel, sinon méthode de calcul",,—

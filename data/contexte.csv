@@ -1,0 +1,6 @@
+indicateur,valeur,unite,libelle,statut,source_id
+emplois_numerique,1300000,personnes,de personnes exercent un métier du numérique en France.,source,insee_numerique
+part_femmes,24,%,"sont des femmes, contre 50 % dans les autres métiers.",source,insee_numerique
+teletravail,74,%,ont télétravaillé au moins une fois au cours du dernier mois.,source,insee_numerique
+hausse_salaires,4.4,%,de hausse des salaires dans l’informatique sur un an.,source,expectra
+tjm_freelance,632,€ HT / jour,en moyenne pour un freelance à Paris.,calcul : moyenne des 20 TJM publiés,hays

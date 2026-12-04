@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech JobScope</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="topbar__title" href="#marche">Tech JobScope</a>
+      <div class="topbar__links">
+        <a href="#marche">Le marché</a>
+        <a href="#metiers">Les métiers</a>
+        <a href="#regions">Les régions</a>
+        <a href="#experience">L’expérience</a>
+      </div>
+    </div>
+    <div class="topbar__progress" id="progress"></div>
+  </nav>
+
+  <main>
+    <section id="marche">
+      <header class="hero wrap">
+        <div class="hero__main">
+          <h1 class="hero__title">En un an, la moitié des offres d’ingénieur informaticien a disparu.</h1>
+          <p class="lede">Offres d’emploi, salaires et loyers : ce que disent les données publiques sur le marché de l’informatique en France en 2026. Faites défiler pour suivre les offres, point par point.</p>
+        </div>
+        <nav class="toc" aria-label="Sommaire">
+          <p class="toc__title">Dans ce récit</p>
+          <ol class="toc__list">
+            <li><a href="#offres"><strong>Le marché</strong><span>Combien d’offres reste-t-il ?</span></a></li>
+            <li><a href="#metiers"><strong>Les métiers</strong><span>Lequel paie le mieux ?</span></a></li>
+            <li><a href="#regions"><strong>Les régions</strong><span>Où s’installer ?</span></a></li>
+            <li><a href="#experience"><strong>L’expérience</strong><span>Débutant ou confirmé ?</span></a></li>
+          </ol>
+        </nav>
+      </header>
+
+      <div class="scrolly" id="offres">
+        <div class="scrolly__panel wrap">
+          <figure class="dots" id="dots-figure" data-state="before">
+            <p class="dots__count"><strong id="dots-count"></strong> <span id="dots-label"></span></p>
+            <div class="dots__grid" id="dots" role="img"></div>
+            <div class="dots__progress" id="dots-progress" role="group" aria-label="Étapes"></div>
+            <p class="dots__story" id="dots-story" aria-live="polite"></p>
+            <figcaption class="dots__legend" data-sources="france_travail_offres">Un point = 10 offres d’emploi d’ingénieur informaticien.</figcaption>
+          </figure>
+        </div>
+        <div class="scrolly__steps" id="steps" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <figure class="photo" aria-hidden="true">
+      <img src="images/metiers.jpg" alt="Personnes travaillant sur des ordinateurs">
+    </figure>
+
+    <section class="chapter wrap" id="metiers">
+      <header class="chapter__head">
+        <p class="stat" id="jobs-stat"></p>
+        <div>
+          <h2>Le métier compte plus que la ville.</h2>
+          <p class="lede">Entre un technicien réseau et un RSSI, le salaire médian fait plus que doubler. Choisissez un métier pour le situer parmi les autres.</p>
+        </div>
+      </header>
+
+      <p class="sentence">
+        En France, un·e
+        <label class="pick">
+          <span class="sr-only">Métier</span>
+          <select id="job-select"></select>
+        </label>
+        gagne en médiane <strong class="mark" id="job-median"></strong> brut par an.
+      </p>
+      <p class="sentence-note" id="job-note"></p>
+
+      <figure class="figure">
+        <div class="chart chart--jobs" id="jobs-chart"></div>
+        <figcaption class="caption" data-sources="robert_half apec expectra">Barre : la moitié des postes se situe entre ces deux bornes. Point : salaire médian. En k€ brut par an. Pour l’Apec et Expectra, les bornes sont estimées à partir de la médiane.</figcaption>
+      </figure>
+    </section>
+
+    <figure class="photo" aria-hidden="true">
+      <img src="images/regions.jpg" alt="Vue d’une ville française">
+    </figure>
+
+    <section class="chapter wrap" id="regions">
+      <header class="chapter__head">
+        <p class="stat" id="regions-stat"></p>
+        <div>
+          <h2>L’Île-de-France paie le mieux, les Pays de la Loire embauchent.</h2>
+          <p class="lede">Salaires, offres et loyers ne racontent pas la même histoire selon la région.</p>
+        </div>
+      </header>
+
+      <div class="beat">
+        <h3>Où se trouvent les offres</h3>
+        <p class="beat__text" id="region-dots-text"></p>
+        <div class="region-dots" id="region-dots"></div>
+        <p class="caption" data-sources="france_travail_offres">Un point = 10 offres. La Corse ne publie pas ses offres.</p>
+      </div>
+
+      <div class="beat">
+        <div class="beat__head">
+          <div>
+            <h3>Ce que chaque région offre</h3>
+            <p class="beat__text">Choisissez un indicateur, puis cliquez sur une région.</p>
+          </div>
+          <div class="switch" id="map-switch" role="group" aria-label="Indicateur affiché sur la carte"></div>
+        </div>
+
+        <div class="split">
+          <figure class="figure figure--flush">
+            <div class="chart chart--map" id="region-map"></div>
+            <figcaption class="caption" id="map-caption"></figcaption>
+          </figure>
+          <div class="region" id="region-detail"></div>
+        </div>
+      </div>
+    </section>
+
+    <figure class="photo" aria-hidden="true">
+      <img src="images/experience.jpg" alt="Jeune diplômé en entretien">
+    </figure>
+
+    <section class="chapter wrap" id="experience">
+      <header class="chapter__head">
+        <p class="stat" id="xp-stat"></p>
+        <div>
+          <h2>Les offres cherchent des débutants, les candidats ont de la bouteille.</h2>
+          <p class="lede" id="xp-lede"></p>
+        </div>
+      </header>
+
+      <div class="beat">
+        <h3>Ce que demandent les offres, ce qu’ont les candidats</h3>
+        <div class="waffles" id="xp-waffles"></div>
+        <p class="caption" data-sources="france_travail_profils">Un carré = 1 % du total. Profils renseignés uniquement : les effectifs sont faibles.</p>
+      </div>
+
+      <div class="beat">
+        <h3>Ce que l’âge rapporte, région par région</h3>
+        <p class="beat__text">Salaire médian d’un ingénieur informaticien avant et après 35 ans.</p>
+        <div class="chart chart--xp" id="xp-regions"></div>
+        <p class="caption" data-sources="insee_salaires">En € brut par mois.</p>
+      </div>
+    </section>
+
+    <section class="context">
+      <div class="wrap">
+        <h2>Le numérique en France, en quelques chiffres</h2>
+        <div class="context__list" id="context"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div>
+        <h2>Méthode et limites</h2>
+        <p>Les données régionales concernent un seul métier, ingénieur informaticien. Les salaires régionaux sont mensuels et bruts ; les salaires par métier sont annuels et bruts.</p>
+        <p>Les sources n’ont pas toutes la même période : elle est indiquée pour chacune dans la liste. Les effectifs par niveau d’expérience sont faibles et ne couvrent que les profils renseignés. Le détail de chaque colonne est décrit dans le fichier data/dictionnaire.csv.</p>
+        <p><a href="#marche">Revenir au début</a></p>
+      </div>
+      <div>
+        <h2>Sources</h2>
+        <ul class="sources" id="source-list"></ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="vendor/echarts.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

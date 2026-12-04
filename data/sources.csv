@@ -1,0 +1,10 @@
+id,nom,producteur,periode,description,url
+france_travail_offres,Data Emploi : offres et demandeurs,France Travail,"T2 2026, comparé au T2 2025","Offres d’emploi et demandeurs d’emploi du métier M1841, ingénieur informaticien, par région.",
+france_travail_profils,Data Emploi : profils,France Travail,T2 2026,"Expérience demandée dans les offres et expérience des demandeurs, profils renseignés uniquement.",
+insee_salaires,Salaires constatés diffusés par Data Emploi,Insee,2022,"Salaire mensuel brut médian des ingénieurs et cadres d’études en informatique : moins de 35 ans, 35 ans et plus, tous âges.",
+carte_loyers,Carte des loyers,Ministère de la Transition écologique,2025,"Loyer d’annonce médian au m², agrégé par région à partir des communes.",
+insee_numerique,Métiers du numérique,Insee,2021-2023,"Effectifs, part des femmes et télétravail dans les métiers du numérique.",https://www.insee.fr/fr/statistiques/8616855
+robert_half,Guide des salaires,Robert Half,2026,Salaire annuel brut médian et fourchette P25-P75 par métier.,https://www.blogdumoderateur.com/grille-salaires-digital-tech-2026-france/
+apec,Rémunérations des cadres,Apec,2025,Salaire annuel brut moyen et fourchette par fonction informatique.,https://www.lemondeinformatique.fr/actualites/lire-les-salaires-des-cadres-it-analyses-par-l-apec-en-2025-98867.html
+expectra,Baromètre des salaires cadres,Expectra,2025,Salaire médian par métier et hausse annuelle des salaires informatiques.,https://www.lemondeinformatique.fr/actualites/lire-salaires-2025-4-9-pour-les-cadres-informaticiens-97753.html
+hays,Étude des rémunérations,Hays,2026,"Taux journaliers moyens des freelances à Paris, 5 métiers et 4 tranches d’ancienneté.",https://www.blogdumoderateur.com/freelance-tech-taux-journaliers-moyens-metier-2026/

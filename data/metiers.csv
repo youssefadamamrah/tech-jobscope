@@ -1,0 +1,13 @@
+metier,p25,mediane,p75,source_id,fourchette
+RSSI,80.0,90.0,110.0,robert_half,source
+Ingénieur·e DevOps,60.0,72.0,80.0,robert_half,source
+Expert·e cybersécurité,52.0,65.0,80.0,robert_half,source
+Lead développeur·se,55.0,65.0,80.0,robert_half,source
+Architecte logiciel,48.0,56.2,66.0,expectra,estimation
+Product owner / manager,45.0,55.0,70.0,robert_half,source
+Développeur·se,42.0,55.0,65.0,robert_half,source
+Data engineer,41.0,47.0,54.0,apec,estimation
+Data scientist,40.0,46.4,55.0,expectra,estimation
+Data analyst,38.0,43.0,48.0,apec,estimation
+Administrateur·rice systèmes et réseaux,37.0,42.0,49.0,apec,estimation
+Technicien·ne systèmes et réseaux,35.0,38.0,42.0,robert_half,source
